@@ -28,6 +28,23 @@ Este asistente de voz tiene diferentes usos, hemos puesto 3 como ejemplos.
 ## 4. TAM, SAM y perfil del cliente
 - Perfil cliente: Gente que quiere más comodidad a la hora de organizar su contenido de entretenimiento (películas y series).
 - TAM: 33.910.812 de personas que tienen un rango de edad entre 10 y 64 en la población española.
+
+
+|      Rango Edad  | Numero de personas |
+|:-----------:|:-----------:|
+|10-14     | 2.526.140		|
+|15-19 |2.417.918		       | 
+|20-24		 | 2.382.448     |    
+|25-29		 | 2.548.736    |    
+|30-34		 | 2.786.314     |    
+|35-39		 | 3.250.538    | 
+|40-44     | 3.923.707		|
+|45-49 |3.945.845		       | 
+|50-54		 | 3.699.275     |    
+|55-59		 | 3.422.655    |    
+|60-64		 | 3.007.236     |    
+|Total	 | 33.910.812     | 
+
 - SAM: 28.145.974 de personas en el rango de edad anterior que poseen un ordenador (representan el 83%)
 
 ## 5. Business model canvas y customer journey
