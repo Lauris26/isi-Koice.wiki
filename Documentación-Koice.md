@@ -1,5 +1,5 @@
-#SPRINT 1
-##1.	Introducción
+# SPRINT 1
+## 1.	Introducción
 
 Nombre de la compañía: Koice
 
