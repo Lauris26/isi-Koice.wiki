@@ -25,6 +25,8 @@ Este asistente de voz tiene diferentes usos, hemos puesto 3 como ejemplos.
 - Ordenar en función de diferentes parámetros
 - Búsqueda de películas por nombre
 
+![alt text](https://github.com/Lauris26/isi-Koice/blob/main/recursos/casosUso.jpeg?raw=true "Casos de uso")
+
 ## 4. TAM, SAM y perfil del cliente
 - Perfil cliente: Gente que quiere más comodidad a la hora de organizar su contenido de entretenimiento (películas y series).
 - TAM: 33.910.812 de personas que tienen un rango de edad entre 10 y 64 en la población española.
@@ -51,6 +53,12 @@ Este asistente de voz tiene diferentes usos, hemos puesto 3 como ejemplos.
 ### Business model canvas
 Estructura de costes
 - Coste: 1455 euros (alquiler Amazon Web Services)
+
+![alt text](https://github.com/Lauris26/isi-Koice/blob/main/recursos/canvas.jpeg?raw=true "Business model canvas")
+
+*Tras unos meses de funcionamiento en local y obtener más masa monetaria
+
+![alt text](https://github.com/Lauris26/isi-Koice/blob/main/recursos/AWS.jpeg?raw=true "Amazon Web Services")
 
 ### Customer journey
 - Descubrimiento: El cliente se entera de la existencia de esta aplicación gracias a un primer momento por el boca a boca o por las redes sociales.
