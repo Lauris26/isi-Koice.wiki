@@ -29,7 +29,7 @@ Este asistente de voz tiene diferentes usos, hemos puesto 3 como ejemplos.
 
 ## 4. TAM, SAM y perfil del cliente
 - Perfil cliente: Gente que quiere más comodidad a la hora de organizar su contenido de entretenimiento (películas y series).
-- TAM: 33.910.812 de personas que tienen un rango de edad entre 10 y 64 en la población española.
+- TAM: El total de personas que tienen un rango de edad entre 10 y 64 en la población española es 33.910.812. Según las últimas estadísticas un 83% de los españoles tienen ordenador por tanto esto nos dejaría un total de 28.145.974 de personas objetivo para nuestro TAM.
 
 
 |      Rango Edad  | Numero de personas |
@@ -47,7 +47,7 @@ Este asistente de voz tiene diferentes usos, hemos puesto 3 como ejemplos.
 |60-64		 | 3.007.236     |    
 |Total	 | 33.910.812     | 
 
-- SAM: 28.145.974 de personas en el rango de edad anterior que poseen un ordenador (representan el 83%)
+- SAM: Actualmente hay un total de 6.200.000 usuarios activos de Netlix en España un total de 4.000.000 y uno de 3.798.000 en Disney+ y Movistar+ respectivamente y 2.667.000 y 1.754.000 en Amazon Prime Video y HBO Max y 1.600.000 de Vodafone TV junto con Orange TV con 642.000. Esto nos da un total de 20.661.000 contando con que un gran porcentaje de estas personas tienen varias o todas las plataformas podemos predecir que aproximadamente un 55% de esas personas podrían usar nuestra aplicación esto nos da un total de 11.363.000 para nuestro SAM.
 
 ## 5. Business model canvas y customer journey
 ### Business model canvas
@@ -62,17 +62,25 @@ Estructura de costes
 
 ### Customer journey
 - Descubrimiento: El cliente se entera de la existencia de esta aplicación gracias a un primer momento por el boca a boca o por las redes sociales.
-- Consideración: El cliente se comunica con nosotros a través de nuestras redes sociales, vía email o página web.
-- Descarga: El cliente podrá obtener nuestra aplicación desde la página web de la empresa. 
-- Servicio: El cliente podrá contactar con nosotros a través del correo electrónico o desde un teléfono de empresa para informar de incidencias a la hora de la descarga o uso.
+- Consideración: El cliente podrá obtener información sobre el servicio gratuito de esta aplicación además de la información sobre el uso de los comandos de voz a usar en ella, para poder comprobar la comodidad que se publicita.
+- Descarga: El cliente podrá obtener nuestra aplicación desde la página web de la empresa, durante la descarga el usuario podrá ver clips publicitarios del uso de nuestra aplicación para que se familiarice con ella antes del uso.
+- Servicio: El cliente desde nuestra aplicación podrá obtener información sobre las películas y series que más le interesan, una lista de sus películas y series favoritas las cuales se descargará y consultar las películas y series por su género para poder comenzar una nueva según su género favorito. Además, en caso de algún fallo o duda el cliente podrá contactar con nosotros a través del correo electrónico o desde un teléfono de empresa para informar de incidencias a la hora de la descarga o uso.
 - Recomendaciones: El cliente nos podrá recomendar en redes sociales.
 - Fidelidad: El cliente se mantendrá con nosotros por la gran variedad de opciones que podrá realizar con la comodidad de únicamente unos comandos de voz.
 
-## 6.KPIs
+
+## 6.KPIs & OKR
 - KPIs: descargas de la aplicación
 - KPIs: clicks anuncios desde la web
 - KPIs: donaciones
 - KPIs: visitas en la web
+- KPIs: descargas del addon del Marketplace de Kodi
+- KPIs: número usuarios se registran menos los que se dan de baja (usuarios activos)
+
+
+- OKR: Número de usuarios registrados: 3.000
+- OKR: Número de personas que visita la página: 100.000
+- OKR: Número de personas que se descarga la aplicación: 3.000
 
 
 
