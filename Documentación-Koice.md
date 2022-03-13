@@ -86,6 +86,7 @@ Estructura de costes
 # SPRINT 2
 
 ## 1. Contrato mercantil de alcance del proyecto
+[Enlace](https://github.com/Lauris26/isi-Koice/blob/main/recursos/contrato-prestacion-servicios.pdf)
 ## 2. Arquitectura global detallada
 ## 3. Tecnologías a usar
 ## 4. Interfaces y estructuras de datos
