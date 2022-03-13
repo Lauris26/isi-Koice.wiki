@@ -91,6 +91,11 @@ Estructura de costes
 ![alt text](https://github.com/Lauris26/isi-Koice/blob/main/recursos/Diagrama%20de%20clases%20ISI.png?raw=true "Diagrama")
 
 ## 3. Tecnologías a usar
+En este proyecto vamos a utilizar las siguientes tecnologías:
+- Para la parte del backend, vamos a utilizar la API públicas de la aplicación Kodi con la librería kodipydent de Python junto con la implementación de rhasspy que se comunica por medio de get y post con el servidor el cual también estará implementado en Python a través del marco de trabajo Flask.
+- Para el caso del frontend, utilizaremos el marco Bootstrap de javascript, html y css y una implementación de la api de imdb en javascript.
+- Para la realización del mockup hemos utilizado la herramienta de generación de prototipos Figma. 
+
 ## 4. Interfaces y estructuras de datos
 ## 5. Mockup de GUI y user experience
 [Enlace Figma](https://www.figma.com/file/ZweFjjtq1f7fCcefL5Lgn5/Koice?node-id=2%3A0)
