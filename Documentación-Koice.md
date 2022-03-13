@@ -90,6 +90,6 @@ Estructura de costes
 ## 2. Arquitectura global detallada
 ## 3. Tecnologías a usar
 ## 4. Interfaces y estructuras de datos
-## 5. Mockup de GUI
+## 5. Mockup de GUI y user experience
 [Enlace Figma](https://www.figma.com/file/ZweFjjtq1f7fCcefL5Lgn5/Koice?node-id=2%3A0)
 
