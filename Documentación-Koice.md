@@ -97,6 +97,8 @@ En este proyecto vamos a utilizar las siguientes tecnologías:
 - Para la realización del mockup hemos utilizado la herramienta de generación de prototipos Figma. 
 
 ## 4. Interfaces y estructuras de datos
+La estructura de datos usada será Json para todas las API tanto para las públicas utilizadas como para la comunicación entre el backend y el frontend.
+
 ## 5. Mockup de GUI y user experience
 [Enlace Figma](https://www.figma.com/file/ZweFjjtq1f7fCcefL5Lgn5/Koice?node-id=2%3A0)
 
