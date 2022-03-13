@@ -88,6 +88,8 @@ Estructura de costes
 ## 1. Contrato mercantil de alcance del proyecto
 [Enlace](https://github.com/Lauris26/isi-Koice/blob/main/recursos/contrato-prestacion-servicios.pdf)
 ## 2. Arquitectura global detallada
+![alt text](hhttps://github.com/Lauris26/isi-Koice/blob/main/recursos/Diagrama%20de%20clases%20ISI.png?raw=true "Diagrama")
+
 ## 3. Tecnologías a usar
 ## 4. Interfaces y estructuras de datos
 ## 5. Mockup de GUI y user experience
