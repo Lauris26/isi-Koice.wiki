@@ -83,4 +83,11 @@ Estructura de costes
 - OKR: Número de personas que se descarga la aplicación: 3.000
 
 
+# SPRINT 2
+
+## 1. Contrato mercantil de alcance del proyecto
+## 2. Arquitectura global detallada
+## 3. Tecnologías a usar
+## 4. Interfaces y estructuras de datos
+## 5. Mockup de GUI
 
