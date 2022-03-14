@@ -105,3 +105,8 @@ La estructura de datos usada será Json para todas las API tanto para las públi
 ## 6. Mockup de GUI y user experience
 [Enlace Figma](https://www.figma.com/file/ZweFjjtq1f7fCcefL5Lgn5/Koice?node-id=2%3A0)
 
+
+![alt text](https://github.com/Lauris26/isi-Koice/blob/main/recursos/UserExperience%20-%20Vista%20Ordenador.PNG?raw=true "User Experience - Vista Ordenador")
+![alt text](https://github.com/Lauris26/isi-Koice/blob/main/recursos/UserExperience%20-%20Vista%20movil.PNG?raw=true "User Experience - Vista movil")
+
+
