@@ -98,6 +98,18 @@ En este proyecto vamos a utilizar las siguientes tecnologías:
 
 ## 4. Interfaces y estructuras de datos
 La estructura de datos usada será Json para todas las API tanto para las públicas utilizadas como para la comunicación entre el backend y el frontend.
+Las interfaces usadas son las siguientes.
+my_kodi.VideoLibrary.GetMovies()
+my_kodi.VideoLibrary.GetTVShows()
+my_kodi.VideoLibrary.GetMovieDetails()
+my_kodi.Player.Open()
+my_kodi.Application.SetVolume()
+my_kodi.Player.PlayPause()
+my_kodi.Player.Stop()
+
+## Prototipos/test tecnologías individuales
+Instancio Kodi y le pido los métodos de obtener los métodos de videolibrary.getmovies(), player.playpause.
+
 
 ## 5. Pruebas conceptos
 [Enlace](https://github.com/Lauris26/isi-Koice/tree/main/pruebasConcepto)
